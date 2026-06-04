@@ -4,7 +4,7 @@ go 1.26.0
 
 require (
 	github.com/google/uuid v1.6.0
-	github.com/jackc/pgx/v5 v5.7.6
+	github.com/jackc/pgx/v5 v5.10.0
 	github.com/knights-analytics/hugot v0.7.4
 	golang.org/x/text v0.37.0
 	gopkg.in/yaml.v3 v3.0.1
